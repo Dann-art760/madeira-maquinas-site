@@ -10,9 +10,7 @@ const loginForm = document.getElementById("loginForm");
 const registerForm = document.getElementById("registerForm");
 const loginMessage = document.getElementById("loginMessage");
 const registerMessage = document.getElementById("registerMessage");
-const apiBase = window.location.protocol === "file:" || window.location.hostname === "localhost"
-  ? "http://localhost:3000"
-  : "";
+const apiBase = "https://madeira-maquinas-site.onrender.com";
 
 async function requestJson(url, options = {}) {
   try {
