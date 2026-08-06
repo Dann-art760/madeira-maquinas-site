@@ -1,0 +1,12 @@
+{
+  "name": "madeira-maquinas-site",
+  "version": "1.0.0",
+  "description": "Site de loja de marcenaria com backend simples e banco de dados local",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}

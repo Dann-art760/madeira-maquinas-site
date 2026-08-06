@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Madeira & Máquinas | Loja especializada</title>
+    <meta
+      name="description"
+      content="Loja completa de materiais e máquinas para marcenaria."
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <a class="brand" href="#home">
+        <span class="brand-mark">🪵</span>
+        <span>Madeira & Máquinas</span>
+      </a>
+
+      <nav class="nav-links">
+        <a href="#produtos">Produtos</a>
+        <a href="#maquinas">Máquinas</a>
+        <a href="#sobre">Sobre</a>
+        <a href="#contato">Contato</a>
+      </nav>
+
+      <div class="header-actions">
+        <button id="themeToggle" class="ghost-btn" aria-label="Alternar tema">🌙</button>
+        <button id="openModalBtn" class="top-auth-btn" type="button">👤 Login e Cadastro</button>
+        <span id="userBadge" class="user-badge hidden"></span>
+      </div>
+    </header>
+
+    <main id="home">
+      <section class="hero">
+        <div class="hero-content">
+          <p class="eyebrow">Loja completa para marcenaria</p>
+          <h1>Materiais, ferramentas e máquinas para transformar sua ideia em realidade.</h1>
+          <p>
+            Encontre madeira de qualidade, acessórios, ferragens e equipamentos profissionais para
+            oficinas e projetos personalizados.
+          </p>
+          <div class="hero-actions">
+            <a href="#produtos" class="primary-btn">Ver catálogo</a>
+            <a href="#contato" class="secondary-btn">Solicitar orçamento</a>
+          </div>
+        </div>
+
+        <div class="hero-card">
+          <h3>Oferta da semana</h3>
+          <ul>
+            <li>📦 Kits de acabamento premium</li>
+            <li>⚙️ Máquinas para serra e usinagem</li>
+            <li>🪵 Madeira maciça e MDF</li>
+          </ul>
+        </div>
+      </section>
+
+      <section id="produtos" class="section">
+        <div class="section-heading">
+          <p class="eyebrow">Produtos em destaque</p>
+          <h2>Materiais escolhidos para cada projeto</h2>
+        </div>
+
+        <div class="card-grid">
+          <article class="product-card">
+            <h3>Madeira maciça</h3>
+            <p>Pinus, eucalipto e cumaru com acabamento premium.</p>
+            <span>Desde R$ 89/m²</span>
+          </article>
+          <article class="product-card">
+            <h3>MDF e compensado</h3>
+            <p>Estruturas resistentes para móveis e decoração.</p>
+            <span>Desde R$ 59/m²</span>
+          </article>
+          <article class="product-card">
+            <h3>Ferragens</h3>
+            <p>Trincos, dobradiças, puxadores e parafusos de alta resistência.</p>
+            <span>Até 40% off</span>
+          </article>
+          <article class="product-card">
+            <h3>Acabamentos</h3>
+            <p>Vernizes, tintas e produtos para proteção e brilho.</p>
+            <span>Novidades</span>
+          </article>
+        </div>
+      </section>
+
+      <section id="maquinas" class="section alt-section">
+        <div class="section-heading">
+          <p class="eyebrow">Máquinas profissionais</p>
+          <h2>Equipamentos para oficina e produção</h2>
+        </div>
+
+        <div class="card-grid machines-grid">
+          <article class="product-card">
+            <h3>Serra circular</h3>
+            <p>Precisão e segurança para cortes retos e angulares.</p>
+            <span>R$ 1.299</span>
+          </article>
+          <article class="product-card">
+            <h3>Furadeira de bancada</h3>
+            <p>Ideal para furos, encaixes e trabalhos detalhados.</p>
+            <span>R$ 899</span>
+          </article>
+          <article class="product-card">
+            <h3>Lixadeira orbital</h3>
+            <p>Acabamento uniforme com menor esforço manual.</p>
+            <span>R$ 749</span>
+          </article>
+        </div>
+      </section>
+
+      <section id="sobre" class="section">
+        <div class="section-heading">
+          <p class="eyebrow">Por que escolher a Madeira & Máquinas</p>
+          <h2>Atendimento especializado e qualidade garantida</h2>
+        </div>
+
+        <div class="info-grid">
+          <div class="info-card">
+            <h3>Entrega rápida</h3>
+            <p>Fretes para toda a região com prazo ágil e rastreio.</p>
+          </div>
+          <div class="info-card">
+            <h3>Profissionais da área</h3>
+            <p>Equipe pronta para ajudar na escolha ideal para seu projeto.</p>
+          </div>
+          <div class="info-card">
+            <h3>Preço justo</h3>
+            <p>Produtos com excelente custo-benefício e condições especiais.</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="contato" class="section contact-section">
+        <div class="section-heading">
+          <p class="eyebrow">Entre em contato</p>
+          <h2>Solicite um orçamento personalizado</h2>
+        </div>
+
+        <form class="contact-form">
+          <input type="text" placeholder="Seu nome" required />
+          <input type="email" placeholder="Seu e-mail" required />
+          <textarea rows="4" placeholder="Descreva seu projeto"></textarea>
+          <button type="submit" class="primary-btn">Enviar</button>
+        </form>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>© 2026 Madeira & Máquinas. Todos os direitos reservados.</p>
+    </footer>
+
+    <div id="authModal" class="modal hidden" aria-hidden="true">
+      <div class="modal-content">
+        <button id="closeAuth" class="close-btn" aria-label="Fechar">×</button>
+        <div class="auth-toggle">
+          <button class="auth-tab active" data-tab="login">Login</button>
+          <button class="auth-tab" data-tab="register">Cadastro</button>
+        </div>
+
+        <form id="loginForm" class="auth-form active">
+          <h3>Entrar na conta</h3>
+          <input type="email" id="loginEmail" placeholder="E-mail" required />
+          <input type="password" id="loginPassword" placeholder="Senha" required />
+          <button type="submit" class="primary-btn">Acessar</button>
+          <p id="loginMessage" class="message"></p>
+        </form>
+
+        <form id="registerForm" class="auth-form">
+          <h3>Criar conta</h3>
+          <input type="text" id="registerName" placeholder="Seu nome" required />
+          <input type="email" id="registerEmail" placeholder="E-mail" required />
+          <input type="password" id="registerPassword" placeholder="Senha" required />
+          <button type="submit" class="primary-btn">Cadastrar</button>
+          <p id="registerMessage" class="message"></p>
+        </form>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
